@@ -1,0 +1,19 @@
+{
+  "accuracy": 0.759,
+  "precision": 0.6324786324786325,
+  "recall": 0.4884488448844885,
+  "f1_score": 0.5512104283054003,
+  "feature_importance": {
+    "tenure_months": 0.08973390182181225,
+    "monthly_charges": 0.17948462957034067,
+    "total_charges": 0.10197278269762694,
+    "num_support_tickets": 0.17539135451450846,
+    "avg_monthly_usage_gb": 0.10486709626741604,
+    "payment_delay_days": 0.11248991879697183,
+    "contract_Month-to-month": 0.14908722650118872,
+    "contract_One year": 0.045680285078915216,
+    "contract_Two year": 0.041292804751219894
+  },
+  "timestamp": "2026-04-14T18:26:43.719244",
+  "model_path": "models/churn_model.pkl"
+}
